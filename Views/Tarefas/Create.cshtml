@@ -1,0 +1,23 @@
+@model AgendaTarefas.Models.Tarefa
+
+<h2>Nova Tarefa</h2>
+
+<form asp-action="Create" method="post">
+    <div>
+        <label>Título</label><br />
+        <input asp-for="Titulo" />
+    </div>
+
+    <div>
+        <label>Descrição</label><br />
+        <textarea asp-for="Descricao"></textarea>
+    </div>
+
+    <div>
+        <label>Data da Tarefa</label><br />
+        <input asp-for="Data" type="datetime-local" />
+    </div>
+
+    <br />
+    <button type="submit">Salvar</button>
+</form>

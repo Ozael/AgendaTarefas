@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "1kXMR8p2w9k=",
+  "success": true,
+  "projectFilePath": "C:\\Projects\\AgendaTarefas\\AgendaTarefas.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ozael\\.nuget\\packages\\microsoft.entityframeworkcore\\10.0.2\\microsoft.entityframeworkcore.10.0.2.nupkg.sha512",
+    "C:\\Users\\ozael\\.nuget\\packages\\microsoft.entityframeworkcore.abstractions\\10.0.2\\microsoft.entityframeworkcore.abstractions.10.0.2.nupkg.sha512",
+    "C:\\Users\\ozael\\.nuget\\packages\\microsoft.entityframeworkcore.analyzers\\10.0.2\\microsoft.entityframeworkcore.analyzers.10.0.2.nupkg.sha512",
+    "C:\\Users\\ozael\\.nuget\\packages\\microsoft.entityframeworkcore.inmemory\\10.0.2\\microsoft.entityframeworkcore.inmemory.10.0.2.nupkg.sha512"
+  ],
+  "logs": []
+}

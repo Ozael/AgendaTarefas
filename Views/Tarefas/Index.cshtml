@@ -1,0 +1,40 @@
+@model IEnumerable<AgendaTarefas.Models.Tarefa>
+
+<h2>Lista de Tarefas</h2>
+
+<a asp-action="Create">Nova Tarefa</a>
+
+<table border="1" cellpadding="5">
+    <tr>
+        <th>Título</th>
+        <th>Descrição</th>
+        <th>Data</th>
+        <th>Status</th>
+        <th>Ações</th>
+    </tr>
+
+    @foreach (var tarefa in Model)
+    {
+        <tr>
+            <td>@tarefa.Titulo</td>
+            <td>@tarefa.Descricao</td>
+            <td>@tarefa.Data.ToString("dd/MM/yyyy HH:mm")</td>
+            <td>@tarefa.Status</td>
+            <td>
+                <a asp-action="Edit" asp-route-id="@tarefa.Id">Editar</a> |
+                <a asp-action="Delete" asp-route-id="@tarefa.Id"
+                    onclick="return confirm('Deseja realmente excluir esta tarefa?');">
+                    Excluir
+                </a>
+
+                @if (tarefa.Status == AgendaTarefas.Models.StatusTarefa.Pendente)
+                {
+                    <text>| </text>
+                    <a asp-action="Finalizar" asp-route-id="@tarefa.Id">Finalizar</a>
+                }
+            </td>
+
+
+        </tr>
+    }
+</table>
